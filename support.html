@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Listen Together – Support</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./Assets/Favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="./Assets/Favicon.png">
+    <!-- Open Graph / Facebook -->
+    <meta property="og:title" content="Listen Together – Support">
+    <meta property="og:description" content="Play your Mac's sound on two or more Bluetooth headphones or speakers at the same time.">
+    <meta property="og:image" content="https://iamelio-dev.github.io/Listen-Together-Website/Assets/Opengraph_image.jpg">
+    <meta property="og:url" content="https://iamelio-dev.github.io/Listen-Together-Website/support.html">
+    <meta property="og:type" content="website">
+    <!-- Twitter / LinkedIn -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Listen Together – Support">
+    <meta name="twitter:description" content="Play your Mac's sound on two or more Bluetooth headphones or speakers at the same time.">
+    <meta name="twitter:image" content="https://iamelio-dev.github.io/Listen-Together-Website/Assets/Opengraph_image.jpg">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+    <style>
+        html, body { 
+            height: 100%;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg: #fafafa;
+            --text: #111;
+            --muted: #555;
+            --accent: #5B50E6;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #111111;
+                --text: #E5E5E5;
+                --muted: #A5A5A5;
+                --accent: #8F86FF;
+            }
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            padding: 16px 24px;
+            background: var(--bg);
+            border-bottom: 1px solid rgba(128, 128, 128, 0.2);
+        }
+
+        .navbar-badge {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 500;
+            font-size: 18px;
+        }
+
+        .navbar-badge img {
+            width: 32px;
+            height: 32px;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            padding-top: 80px;
+        }
+
+        .privacy-policy {
+            max-width: 700px;
+            padding: 40px 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 32px;
+        }
+
+        .logo img {
+            width: 62px;
+            height: 62px;
+            margin: -6px;
+        }
+
+        .privacy-policy a.logo {
+            text-decoration: none;
+            color: var(--text);
+        }
+
+        .logo span {
+            font-size: 28px;
+            font-weight: 500;
+        }
+
+        .privacy-policy h1 {
+            font-size: 24px;
+            font-weight: 600;
+            margin-top: 32px;
+            margin-bottom: 16px;
+            color: var(--text);
+        }
+
+        .privacy-policy h1:first-of-type {
+            font-size: 48px;
+            margin-top: 0;
+        }
+
+        .privacy-policy p {
+            font-size: 16px;
+            line-height: 1.7;
+            color: var(--muted);
+            margin-bottom: 16px;
+        }
+
+        .privacy-policy .effective-date {
+            font-weight: 400;
+            margin-bottom: 48px;
+            color: var(--muted);
+        }
+
+        .privacy-policy a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .privacy-policy a:hover {
+            text-decoration: underline;
+        }
+
+        .privacy-policy ul {
+            margin: 0 0 16px 0;
+            padding-left: 24px;
+        }
+
+        .privacy-policy li {
+            font-size: 16px;
+            line-height: 1.7;
+            color: var(--muted);
+            margin-bottom: 8px;
+        }
+
+        .contact-card {
+            margin: 8px 0 48px;
+            padding: 22px 24px;
+            border-radius: 18px;
+            background: rgba(128, 128, 128, 0.08);
+            border: 1px solid rgba(128, 128, 128, 0.18);
+        }
+
+        .contact-card p {
+            margin: 0 0 6px;
+        }
+
+        .contact-card .email {
+            font-size: 18px;
+            font-weight: 500;
+        }
+
+        .support h2 {
+            font-size: 18px;
+            font-weight: 500;
+            margin: 28px 0 8px;
+            color: var(--text);
+        }
+
+        .support h2 + p {
+            margin-top: 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 24px;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        footer a {
+            color: var(--muted);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            .privacy-policy h1:first-of-type {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <main>
+        <section class="privacy-policy support">
+            <a class="logo" href="./index.html">
+                <img src="./Assets/Icon.png" alt="Listen Together icon">
+                <span>Listen Together</span>
+            </a>
+            <h1>Support</h1>
+<p class="effective-date">Help with Listen Together for Mac</p>
+
+<div class="contact-card">
+<p>Something not working, or have an idea? Write to me and I’ll get back to you.</p>
+<a class="email" href="mailto:hello@iamelio.com?subject=Listen Together Support">hello@iamelio.com</a>
+</div>
+
+<h1>Getting Started</h1>
+
+<h2>What do I need?</h2>
+<p>
+A Mac with macOS 14 Sonoma or later, and two or more Bluetooth headphones or speakers connected to it.
+</p>
+
+<h2>How do I listen together?</h2>
+<p>
+Connect your headphones to your Mac, click the headphones icon in the menu bar, and tick two or more devices.
+Your Mac’s sound now plays on all of them. Untick one to stop, and your Mac goes back to its usual sound.
+</p>
+
+<h2>My headphones don’t show up in the list.</h2>
+<p>
+Listen Together shows Bluetooth devices that are connected to your Mac. Open Bluetooth Settings from the
+Listen Together menu and connect them there first. To see every output, including wired ones, turn on
+“Show All Outputs” in the menu.
+</p>
+
+<h1>While Listening</h1>
+
+<h2>How do I change the volume?</h2>
+<p>
+Each device gets its own volume slider in the menu while you’re listening together, so everyone can pick their
+own level. The volume keys on your keyboard don’t change it, because macOS has no single volume for several
+outputs at once.
+</p>
+
+<h2>One pair sounds slightly behind the other.</h2>
+<p>
+Bluetooth headphones from different makers can have slightly different delays. Listen Together keeps them in
+step, but for the best sync use two of the same kind, for example two pairs of AirPods.
+</p>
+
+<h2>How do I start Listen Together when I log in?</h2>
+<p>
+Turn on “Open at login” at the end of the welcome tour (choose Welcome Tour… in the menu to see it again), or
+add Listen Together in System Settings → General → Login Items.
+</p>
+
+<h1>Free Nights and Purchase</h1>
+
+<h2>What counts as a free movie night?</h2>
+<p>
+You get 3 free movie nights. A night counts once two or more devices have played together for more than an
+hour in total on the same day, and at most one is counted per day. Trying it out for a few minutes doesn’t use
+one up.
+</p>
+
+<h2>How do I unlock Listen Together?</h2>
+<p>
+Choose Unlock Listen Together… in the menu. It’s a one-time purchase: no subscription, and every update is
+included. Family Sharing is supported.
+</p>
+
+<h2>How do I restore my purchase on another Mac?</h2>
+<p>
+Choose Unlock Listen Together… in the menu and click Restore Purchase. Make sure you’re signed in to the App
+Store with the same Apple Account you used to buy it.
+</p>
+
+<h2>How do I get a refund?</h2>
+<p>
+Purchases are handled by Apple. You can request a refund at
+<a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.
+</p>
+
+<h1>Privacy</h1>
+<p>
+Listen Together never records or uploads your audio, and has no account, ads or analytics. Read the full
+<a href="./privacy-policy.html">Privacy Policy</a>.
+</p>
+
+        </section>
+    </main>
+
+    <footer>
+        <div>
+            <p>&copy; Listen Together 2026 · <a href="./index.html">Home</a> · <a href="./privacy-policy.html">Privacy Policy</a></p>
+        </div>
+    </footer>
+</body>
+</html>
